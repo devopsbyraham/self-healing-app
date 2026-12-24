@@ -27,7 +27,7 @@ spec:
 
       containers:
         - name: backend
-          image: rahamshaik/zomato_new:0436748936d87c8d775163a1eeb1f8ba0d1d548e
+          image: rahamshaik/zomato_new:56703262a251b4166880d7ed13e2b5ab696526c4
 
           ports:
             - containerPort: 3000
